@@ -147,6 +147,38 @@ content:
       - { name: card_heading, label: Side card heading, type: string }
       - { name: card_description, label: Side card text, type: text }
 
+  - name: blog-posts
+    label: Blog Posts
+    type: collection
+    path: content/blog
+    filename: "{primary}.md"
+    exclude: [.gitkeep]
+    view:
+      fields: [title, date, excerpt]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Article title
+        type: string
+        required: true
+      - name: date
+        label: Publish date
+        type: date
+        required: true
+      - name: excerpt
+        label: Short description
+        type: text
+      - name: cover
+        label: Featured image
+        type: image
+      - name: body
+        label: Article content
+        type: rich-text
+
 settings:
   content:
     merge: true

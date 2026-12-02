@@ -177,7 +177,7 @@ for (const post of posts) {
     '<title>' + escapeHtml(post.title) + ' | RankFlowMedia</title><meta name="description" content="' + escapeHtml(post.excerpt || "") + '">' +
     '<link rel="stylesheet" href="../../styles.css"></head><body>' +
     '<header class="topbar"><div class="wrap nav"><a class="brand" href="/">RANKFLOW<span>MEDIA</span></a>' +
-    '<nav class="navlinks"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/blog/">Blog</a><a href="/contact.html">Contact</a></nav>' +
+    '<nav class="navlinks"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">My Services</a><a href="/seo-outreach.html">SEO Outreach</a><a href="/portfolio.html">Portfolio</a><a href="/blog/">Blog</a><a href="/contact.html">Contact</a></nav>' +
     '<a class="btn nav-cta" href="/contact.html">Let\'s Talk →</a></div></header>' +
     '<main><section class="pagehero"><div class="wrap"><p class="eyebrow">' + escapeHtml(post.date || "") + '</p><h1>' + escapeHtml(post.title) + '</h1>' +
     '<p class="lead">' + escapeHtml(post.excerpt || "") + '</p>' + image + '</div></section>' +

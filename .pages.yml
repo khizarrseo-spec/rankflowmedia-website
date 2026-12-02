@@ -89,8 +89,6 @@ content:
       - { name: service_guest_description, label: Guest posting description, type: text }
       - { name: service_insertion_title, label: Link insertion title, type: string }
       - { name: service_insertion_description, label: Link insertion description, type: text }
-      - { name: service_outreach_title, label: SEO outreach title, type: string }
-      - { name: service_outreach_description, label: SEO outreach description, type: text }
       - { name: service_custom_title, label: Custom campaign title, type: string }
       - { name: service_custom_description, label: Custom campaign description, type: text }
   - name: contact

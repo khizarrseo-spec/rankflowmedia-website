@@ -55,3 +55,5 @@ if (fs.existsSync(blogSource)) {
 }
 
 console.log("RankFlowMedia website built successfully in dist/");
+
+// Redeploy after enabling Netlify form detection.

@@ -17,7 +17,8 @@ const pages = [
   ["contact.html", "contact"],
   ["guest-posting.html", "guest-posting"],
   ["link-insertion.html", "link-insertion"],
-  ["seo-outreach.html", "seo-outreach"]
+  ["seo-outreach.html", "seo-outreach"],
+  ["portfolio.html", "portfolio"]
 ];
 
 function escapeHtml(value) {

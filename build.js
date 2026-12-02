@@ -45,7 +45,10 @@ if (fs.existsSync(portfolioSource)) {
   fs.copyFileSync(portfolioSource, path.join(output, "portfolio.html"));
 }
 
-// Ensure the clean /portfolio URL serves the static portfolio page.\nfs.writeFileSync(path.join(output, "_redirects"), "/portfolio /portfolio.html 200\\n/portfolio/ /portfolio.html 200\\n");\n\nconst thankYouSource = path.join(source, "thank-you.html");
+// Ensure the clean /portfolio URL serves the static portfolio page.
+fs.writeFileSync(path.join(output, "_redirects"), "/portfolio /portfolio.html 200\n/portfolio/ /portfolio.html 200\n");
+
+const thankYouSource = path.join(source, "thank-you.html");
 if (fs.existsSync(thankYouSource)) {
   fs.copyFileSync(thankYouSource, path.join(output, "thank-you.html"));
 }

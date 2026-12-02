@@ -39,6 +39,11 @@ for (const item of ["styles.css", "script.js"]) {
   fs.copyFileSync(path.join(root, item), path.join(output, item));
 }
 
+const uploadsSource = path.join(root, "public", "uploads");
+if (fs.existsSync(uploadsSource)) {
+  fs.cpSync(uploadsSource, path.join(output, "uploads"), { recursive: true });
+}
+
 const blogSource = path.join(root, "blog");
 if (fs.existsSync(blogSource)) {
   fs.cpSync(blogSource, path.join(output, "blog"), { recursive: true });

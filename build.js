@@ -18,6 +18,7 @@ const pages = [
   ["guest-posting.html", "guest-posting"],
   ["link-insertion.html", "link-insertion"],
   ["seo-outreach.html", "seo-outreach"],
+  ["portfolio.html", "portfolio"],
   ["portfolio.html", "portfolio"]
 ];
 

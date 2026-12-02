@@ -147,6 +147,18 @@ content:
       - { name: card_heading, label: Side card heading, type: string }
       - { name: card_description, label: Side card text, type: text }
 
+  - name: portfolio
+    label: Portfolio page
+    type: file
+    path: content/pages/portfolio.json
+    format: json
+    fields:
+      - { name: hero_eyebrow, label: Small heading, type: string }
+      - { name: hero_title, label: Main heading, type: string }
+      - { name: hero_description, label: Intro text, type: text }
+      - { name: portfolio_heading, label: Portfolio heading, type: string }
+      - { name: portfolio_description, label: Portfolio text, type: text }
+
   - name: blog-posts
     label: Blog Posts
     type: collection

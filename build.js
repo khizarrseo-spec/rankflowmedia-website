@@ -41,6 +41,11 @@ for (const [filename, key] of pages) {
   fs.writeFileSync(path.join(output, filename), html);
 }
 
+const portfolioSource = path.join(source, "portfolio.html");
+if (fs.existsSync(portfolioSource)) {
+  fs.copyFileSync(portfolioSource, path.join(output, "portfolio.html"));
+}
+
 const thankYouSource = path.join(source, "thank-you.html");
 if (fs.existsSync(thankYouSource)) {
   fs.copyFileSync(thankYouSource, path.join(output, "thank-you.html"));

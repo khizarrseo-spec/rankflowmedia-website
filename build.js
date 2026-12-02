@@ -35,6 +35,11 @@ for (const [filename, key] of pages) {
   fs.writeFileSync(path.join(output, filename), html);
 }
 
+const thankYouSource = path.join(source, "thank-you.html");
+if (fs.existsSync(thankYouSource)) {
+  fs.copyFileSync(thankYouSource, path.join(output, "thank-you.html"));
+}
+
 for (const item of ["styles.css", "script.js"]) {
   fs.copyFileSync(path.join(root, item), path.join(output, item));
 }

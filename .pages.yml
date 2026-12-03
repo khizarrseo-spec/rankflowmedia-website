@@ -3,149 +3,50 @@ media:
   output: /uploads
 
 content:
-  - name: home
-    label: Home page
-    type: file
-    path: content/pages/home.json
-    format: json
+  - name: available-sites
+    label: Available Sites
+    type: collection
+    path: content/sites
+    filename: "{primary}.json"
+    view:
+      primary: domain
+      fields: [domain, service, niche, dr, organic_traffic, price, status]
+      search: [domain, niche, service, countries]
+      sort: [domain, dr, organic_traffic]
     fields:
-      - name: hero_eyebrow
-        label: Small heading
+      - name: domain
+        label: Website domain
         type: string
-      - name: hero_title
-        label: Main heading
+        required: true
+      - name: service
+        label: Service type (Guest Posting / Link Insertion / Both)
         type: string
-      - name: hero_description
-        label: Intro text
+        required: true
+      - name: niche
+        label: Niche
+        type: string
+      - name: dr
+        label: Domain Rating (DR)
+        type: number
+      - name: organic_traffic
+        label: Monthly organic traffic
+        type: number
+      - name: countries
+        label: Top traffic countries
+        type: string
+      - name: price
+        label: Price
+        type: string
+      - name: website_url
+        label: Website URL
+        type: string
+      - name: notes
+        label: Notes / requirements
         type: text
-      - name: services_eyebrow
-        label: Services small heading
+      - name: status
+        label: Listing status (Active or Inactive)
         type: string
-      - name: services_heading
-        label: Services heading
-        type: string
-      - name: services_description
-        label: Services intro
-        type: text
-      - name: home_guest_title
-        label: Guest posting title
-        type: string
-      - name: home_guest_description
-        label: Guest posting description
-        type: text
-      - name: home_insertion_title
-        label: Link insertion title
-        type: string
-      - name: home_insertion_description
-        label: Link insertion description
-        type: text
-      - name: home_outreach_title
-        label: SEO outreach title
-        type: string
-      - name: home_outreach_description
-        label: SEO outreach description
-        type: text
-      - name: why_eyebrow
-        label: Why us small heading
-        type: string
-      - name: why_heading
-        label: Why us heading
-        type: string
-      - name: why_description
-        label: Why us text
-        type: text
-      - name: cta_eyebrow
-        label: Final section small heading
-        type: string
-      - name: cta_heading
-        label: Final section heading
-        type: string
-      - name: cta_description
-        label: Final section text
-        type: text
-  - name: about
-    label: About page
-    type: file
-    path: content/pages/about.json
-    format: json
-    fields:
-      - { name: hero_eyebrow, label: Small heading, type: string }
-      - { name: hero_title, label: Main heading, type: string }
-      - { name: hero_description, label: Intro text, type: text }
-      - { name: about_heading, label: About heading, type: string }
-      - { name: about_paragraph_one, label: First paragraph, type: text }
-      - { name: about_paragraph_two, label: Second paragraph, type: text }
-      - { name: approach_heading, label: Approach heading, type: string }
-  - name: services
-    label: Services page
-    type: file
-    path: content/pages/services.json
-    format: json
-    fields:
-      - { name: hero_eyebrow, label: Small heading, type: string }
-      - { name: hero_title, label: Main heading, type: string }
-      - { name: hero_description, label: Intro text, type: text }
-      - { name: service_guest_title, label: Guest posting title, type: string }
-      - { name: service_guest_description, label: Guest posting description, type: text }
-      - { name: service_insertion_title, label: Link insertion title, type: string }
-      - { name: service_insertion_description, label: Link insertion description, type: text }
-      - { name: service_outreach_title, label: SEO outreach title, type: string }
-      - { name: service_outreach_description, label: SEO outreach description, type: text }
-      - { name: service_custom_title, label: Custom campaign title, type: string }
-      - { name: service_custom_description, label: Custom campaign description, type: text }
-  - name: contact
-    label: Contact page
-    type: file
-    path: content/pages/contact.json
-    format: json
-    fields:
-      - { name: hero_eyebrow, label: Small heading, type: string }
-      - { name: hero_title, label: Main heading, type: string }
-      - { name: hero_description, label: Intro text, type: text }
-      - { name: contact_eyebrow, label: Contact small heading, type: string }
-      - { name: contact_heading, label: Contact heading, type: string }
-      - { name: contact_description, label: Contact text, type: text }
-      - { name: contact_email, label: Email address, type: string }
-      - { name: contact_phone, label: Phone number, type: string }
-  - name: guest-posting
-    label: Guest posting page
-    type: file
-    path: content/pages/guest-posting.json
-    format: json
-    fields:
-      - { name: hero_eyebrow, label: Small heading, type: string }
-      - { name: hero_title, label: Main heading, type: string }
-      - { name: hero_description, label: Intro text, type: text }
-      - { name: section_heading, label: Section heading, type: string }
-      - { name: section_description, label: Section text, type: text }
-      - { name: card_heading, label: Side card heading, type: string }
-      - { name: card_description, label: Side card text, type: text }
-  - name: link-insertion
-    label: Link insertion page
-    type: file
-    path: content/pages/link-insertion.json
-    format: json
-    fields:
-      - { name: hero_eyebrow, label: Small heading, type: string }
-      - { name: hero_title, label: Main heading, type: string }
-      - { name: hero_description, label: Intro text, type: text }
-      - { name: section_heading, label: Section heading, type: string }
-      - { name: section_description, label: Section text, type: text }
-      - { name: card_heading, label: Side card heading, type: string }
-      - { name: card_description, label: Side card text, type: text }
-  - name: seo-outreach
-    label: SEO outreach page
-    type: file
-    path: content/pages/seo-outreach.json
-    format: json
-    fields:
-      - { name: hero_eyebrow, label: Small heading, type: string }
-      - { name: hero_title, label: Main heading, type: string }
-      - { name: hero_description, label: Intro text, type: text }
-      - { name: section_heading, label: Section heading, type: string }
-      - { name: section_description, label: Section text, type: text }
-      - { name: card_heading, label: Side card heading, type: string }
-      - { name: card_description, label: Side card text, type: text }
+        default: Active
 
 settings:
   content:

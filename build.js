@@ -49,11 +49,6 @@ if (fs.existsSync(uploadsSource)) {
   fs.cpSync(uploadsSource, path.join(output, "uploads"), { recursive: true });
 }
 
-const blogSource = path.join(root, "blog");
-if (fs.existsSync(blogSource)) {
-  fs.cpSync(blogSource, path.join(output, "blog"), { recursive: true });
-}
-
 console.log("RankFlowMedia website built successfully in dist/");
 
 // Redeploy after enabling Netlify form detection.

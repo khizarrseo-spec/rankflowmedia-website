@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse RankFlowMedia's available guest posting and link insertion websites.">
+<title>Available Websites | RankFlowMedia</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.posts-hero{padding:76px 0 54px;background:radial-gradient(ellipse at 80% 15%,rgba(39,206,137,.13),transparent 36%),linear-gradient(135deg,#0d1727,#080d17 68%)}
+.posts-hero h1{max-width:820px}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 24px}.toolbar input,.toolbar select{background:#111b2b;border:1px solid #2a374c;color:#f4f6fb;padding:13px 15px;border-radius:7px;font:inherit}.toolbar input{flex:1;min-width:220px}.toolbar select{min-width:190px}.results-line{color:var(--muted);font-size:14px;margin-bottom:16px}
+.site-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.site-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:23px;min-width:0}.site-card-top,.site-card-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.site-type{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--green);font-weight:800}.availability{font-size:11px;color:#79e6b6;background:rgba(39,206,137,.1);padding:4px 9px;border-radius:30px}.site-card h3{margin:16px 0 2px;overflow-wrap:anywhere}.site-card h3 a:hover{color:var(--green)}.niche{margin:0 0 18px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:15px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.metrics div{display:flex;flex-direction:column;gap:3px;min-width:0}.metrics small{font-size:11px;color:var(--muted)}.metrics strong{font-size:16px;overflow-wrap:anywhere}.site-notes{color:var(--muted);font-size:13px}.site-card-bottom{margin-top:18px}.site-card-bottom strong{color:var(--gold)}.empty-state{grid-column:1/-1;padding:40px;text-align:center;border:1px dashed #43516a;border-radius:12px;background:#0e1726}.empty-state p{color:var(--muted);max-width:550px;margin:10px auto 22px}.no-results{display:none;text-align:center;color:var(--muted);padding:35px}.footer-links{gap:12px}
+@media(max-width:650px){.site-grid{grid-template-columns:1fr}.posts-hero{padding:60px 0 42px}.toolbar{flex-direction:column}.toolbar input,.toolbar select{width:100%}.metrics{gap:5px}.metrics strong{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="index.html">RANKFLOW<span>MEDIA</span></a>
+<button class="menu" aria-expanded="false" aria-label="Open navigation">Menu</button>
+<nav class="navlinks"><a class="active" href="index.html">Posts</a><a href="index.html#listings">Available Sites</a></nav>
+<a class="btn nav-cta" href="https://wa.me/923047411349" target="_blank" rel="noopener">Contact ↗</a>
+</div></header>
+<main>
+<section class="posts-hero"><div class="wrap"><div class="eyebrow">RankFlowMedia Marketplace</div><h1>Guest Posting &amp; Link Insertion Websites</h1><p class="lead">Browse available websites, compare their key metrics and contact us for placements. New websites are added regularly.</p><div class="actions"><a class="btn" href="#listings">Browse Available Sites ↓</a><a class="btn secondary" href="https://www.linkedin.com/company/rankflowmedia/" target="_blank" rel="noopener">Follow RankFlowMedia ↗</a></div></div></section>
+<section class="section" id="listings"><div class="wrap"><div class="section-head"><div class="eyebrow">Available inventory</div><h2>Website Listings</h2><p class="muted">Choose a website that matches your niche and campaign requirements.</p></div>
+<div class="toolbar"><input id="siteSearch" type="search" placeholder="Search domain, niche or country..." aria-label="Search websites"><select id="serviceFilter" aria-label="Filter by service"><option value="">All services</option><option value="guest">Guest Posting</option><option value="insertion">Link Insertion</option><option value="both">Both services</option></select></div>
+<div class="results-line"><span id="resultCount">{{total_count}}</span> available website(s)</div>
+<div class="site-grid" id="siteGrid">{{site_cards}}</div><div class="no-results" id="noResults">No websites match your search. Try another keyword or contact us.</div>
+</div></section>
+<section class="section alt"><div class="wrap banner"><div><div class="eyebrow">Need a custom list?</div><h2>Tell us your requirements</h2><p class="muted">Share your target niche, DR, traffic and budget. We will help you find suitable websites.</p></div><a class="btn" href="https://wa.me/923047411349" target="_blank" rel="noopener">WhatsApp Us ↗</a></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div>© <span data-year></span> RankFlowMedia. Link building with relevance and care.</div><div class="footer-links"><a href="index.html">Posts</a><a href="https://www.linkedin.com/company/rankflowmedia/" target="_blank" rel="noopener">LinkedIn</a></div></div></footer>
+<script src="script.js"></script>
+<script>
+(function(){
+ const search=document.getElementById('siteSearch'), filter=document.getElementById('serviceFilter'), cards=[...document.querySelectorAll('.site-card')], count=document.getElementById('resultCount'), empty=document.getElementById('noResults');
+ function update(){const q=search.value.trim().toLowerCase(), f=filter.value;let shown=0;cards.forEach(card=>{const hay=card.dataset.search||'', service=card.dataset.service||'';const matchesQ=hay.includes(q);const matchesF=!f||(f==='guest'&&service.includes('guest'))||(f==='insertion'&&(service.includes('insertion')||service.includes('niche edit')))||(f==='both'&&service.includes('both'));const visible=matchesQ&&matchesF;card.hidden=!visible;if(visible)shown++});count.textContent=shown;empty.style.display=shown?'none':'block'}
+ search.addEventListener('input',update);filter.addEventListener('change',update);
+})();
+</script>
+</body></html>

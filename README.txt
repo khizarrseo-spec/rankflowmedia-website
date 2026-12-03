@@ -1,24 +1,26 @@
-RANKFLOWMEDIA WEBSITE - UPDATED VERSION
+RANKFLOWMEDIA — POSTS WEBSITE
 
-This is a multi-page static website for RankFlowMedia.
-It includes Home, About, Services, Guest Posting, Link Insertion, SEO Outreach, Contact, and a Blog page that says "Insights coming soon" (no sample articles).
+This branch now builds a focused RankFlowMedia website with one public page:
+- Posts / Available Websites
+- Guest Posting and Link Insertion listings are shown on this page.
+- The Pages CMS Content sidebar contains an "Available Sites" collection for managing listings.
 
-IMPORTANT:
-- Your existing Netlify project name and URL do not need to change.
-- Contact details included:
-  Email: khizarrseo@gmail.com
-  WhatsApp: +92 304 7411349
-  LinkedIn: https://www.linkedin.com/company/rankflowmedia/
-- The contact form uses Netlify Forms attributes. After deploying, check Netlify > Forms to confirm Netlify detected "project-inquiry". Submit a test form to verify receipt.
-- This ZIP contains the full website. Deploy the extracted folder to your EXISTING Netlify site, not as a new site.
+HOW TO ADD A WEBSITE
+1. Open the RankFlowMedia project in Pages CMS.
+2. Open Content > Available Sites.
+3. Choose New entry.
+4. Add the domain, service type, niche, DR, monthly organic traffic, top traffic countries, price, website URL and notes.
+5. Set Listing status to Active to show it publicly. Set it to Inactive to hide it.
+6. Save. Pages CMS commits the listing to the connected GitHub branch. The website updates after the configured deployment finishes.
 
-DEPLOY:
-1. Extract this ZIP on your computer.
-2. Open your existing site in Netlify.
-3. Go to Deploys.
-4. Find the manual deploy / drag-and-drop area (or open the deploy file upload area).
-5. Drag the extracted folder's CONTENTS (index.html, styles.css, script.js, folders and other .html files) into the deploy area.
-6. Wait for the deploy to finish.
-7. Open https://rankflowmedia.netlify.app and test navigation and contact form.
+CONTACT DETAILS
+Email: khizarrseo@gmail.com
+WhatsApp: +92 304 7411349
+LinkedIn: https://www.linkedin.com/company/rankflowmedia/
 
-Do not change the project name. The URL should remain rankflowmedia.netlify.app.
+BUILD
+Run: npm run build
+Output: dist/
+
+DEPLOYMENT NOTE
+The code changes have been committed to the cms-setup branch. This does not by itself confirm that the live Netlify site has deployed this branch. Check the Netlify production branch / deploy status before treating the public site as updated.
